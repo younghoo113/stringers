@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# This repository is a static collection (Markdown, Python CLI scripts, brand
+# images) with no framework or package manager, so there is nothing to build.
+# Netlify publishes the repository root as-is; index.html is the landing page.
+[build]
+  publish = "."
