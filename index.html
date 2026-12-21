@@ -8,58 +8,56 @@ HTML<!DOCTYPE html>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", sans-serif;
-      background: #f8f8f7;
+      background: #f7f7f5;
       color: #111;
       line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 40px 20px;
+      padding: 40px 20px 80px;
     }
     .container {
-      max-width: 640px;
-      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
       text-align: center;
+      margin-bottom: 56px;
     }
     .logo {
-      width: 72px;
-      height: 72px;
+      width: 64px;
+      height: 64px;
       background: #111;
-      border-radius: 18px;
+      border-radius: 16px;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin: 0 auto 28px;
+      margin: 0 auto 20px;
       color: #fff;
-      font-size: 28px;
+      font-size: 24px;
       font-weight: 600;
     }
     h1 {
-      font-size: 32px;
+      font-size: 28px;
       font-weight: 700;
       letter-spacing: -0.5px;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
     .dot { color: #22c55e; }
-    p {
+    .desc {
       color: #666;
-      font-size: 16px;
-      margin-bottom: 36px;
+      font-size: 15px;
+      margin-bottom: 24px;
     }
-    .buttons {
+    .top-links {
       display: flex;
-      gap: 12px;
+      gap: 10px;
       justify-content: center;
       flex-wrap: wrap;
     }
     a.btn {
       display: inline-block;
-      padding: 12px 24px;
+      padding: 10px 20px;
       border-radius: 999px;
       text-decoration: none;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 500;
       transition: all 0.15s;
     }
@@ -74,27 +72,92 @@ HTML<!DOCTYPE html>
       border: 1px solid #ddd;
     }
     .btn-secondary:hover { border-color: #999; }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: #333;
+    }
+    .style-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .style-card {
+      background: #fff;
+      border: 1px solid #eaeaea;
+      border-radius: 12px;
+      padding: 16px 18px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.15s;
+    }
+    .style-card:hover {
+      border-color: #ccc;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .style-name {
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .style-desc {
+      font-size: 13px;
+      color: #666;
+    }
     .footer {
-      margin-top: 60px;
+      text-align: center;
       font-size: 13px;
       color: #999;
+      margin-top: 40px;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="logo">Y</div>
-    <h1>yangtaiskill<span class="dot">.</span></h1>
-    <p>个人 UI 风格与设计参考库<br>基于开源项目持续更新</p>
-    
-    <div class="buttons">
-      <a class="btn btn-primary" href="https://github.com/younghoo113/stringers" target="_blank">查看 GitHub</a>
-      <a class="btn btn-secondary" href="https://stringers.io/styles/" target="_blank">浏览全部风格</a>
-      <a class="btn btn-secondary" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">DESIGN.md 文件</a>
+    <header>
+      <div class="logo">Y</div>
+      <h1>yangtaiskill<span class="dot">.</span></h1>
+      <p class="desc">个人 UI 风格与设计参考库<br>基于开源项目持续更新</p>
+      <div class="top-links">
+        <a class="btn btn-primary" href="https://github.com/younghoo113/stringers" target="_blank">查看 GitHub</a>
+        <a class="btn btn-secondary" href="https://stringers.io/styles/" target="_blank">浏览全部 307 套风格</a>
+        <a class="btn btn-secondary" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">DESIGN.md 文件</a>
+      </div>
+    </header>
+
+    <h2>精选风格示例</h2>
+    <div class="style-grid">
+      <a class="style-card" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">
+        <div class="style-name">Native</div>
+        <div class="style-desc">清透液态玻璃，浮在极简晨雾画布上</div>
+      </a>
+      <a class="style-card" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">
+        <div class="style-name">Ivory Tide</div>
+        <div class="style-desc">象牙白纸上的衬线句子，底部漫起天色潮汐</div>
+      </a>
+      <a class="style-card" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">
+        <div class="style-name">Iris Keepsake</div>
+        <div class="style-desc">珍珠底白卡片上悬一枚鸢尾紫</div>
+      </a>
+      <a class="style-card" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">
+        <div class="style-name">Fathom Veil</div>
+        <div class="style-desc">暮色深海蓝上浮着半透明静卡</div>
+      </a>
+      <a class="style-card" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">
+        <div class="style-name">Coral Cadence</div>
+        <div class="style-desc">暖白柔和卡片配活力珊瑚橙</div>
+      </a>
+      <a class="style-card" href="https://github.com/younghoo113/stringers/tree/main/design-md" target="_blank">
+        <div class="style-name">Sable Salon</div>
+        <div class="style-desc">纯黑画廊墙，图块只隔一根发丝</div>
+      </a>
     </div>
 
     <div class="footer">
-      yangtaiskill · 基于开源项目构建
+      yangtaiskill · 基于开源项目构建 · 每日自动同步
     </div>
   </div>
 </body>
